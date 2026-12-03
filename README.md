@@ -3,9 +3,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=pablovillarlopez&label=Profile%20views&color=0e75b6&style=flat" alt="pablovillarlopez" /> </p>
 
-- 🔭 I’m currently studying on **the last year of the Bachelor in Video Game Design and Development**
+- 🔭 I’m currently studying a **Master's Degree of Web Applications Development**
 
-- 🌱 I’m currently learning **C++ and Unreal Engine**
+- 🌱 I’m currently learning **Web Full Stack Development**
 
 - 👯 I’m looking to collaborate on **Video Game projects**
 
